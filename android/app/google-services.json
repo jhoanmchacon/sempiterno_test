@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897178692627",
+    "project_id": "sempiterno-test",
+    "storage_bucket": "sempiterno-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897178692627:android:27d9f9dd5d7ac2796f23e6",
+        "android_client_info": {
+          "package_name": "com.example.sempiternoTest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtaoEMeZEsu8JyT0qo2yglD9vAjKofAEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
